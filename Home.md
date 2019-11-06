@@ -2,7 +2,7 @@
 
 ### [ohssr.shop](http://ohssr.shop) 墙了国内无法访问
 
-### [ohssr.nl](http;//ohssr.nl)可用
-### [ohssr.eu](http://ohssr.eu) 可用
-### [ohssr.fun](http://ohssr.fun)可用
+### [300cloud.xyz](http;//300cloud.xyz)可用
+### [300cloud.me](http://300cloud.me) 可用
+
 ### [ohssr.xyz](http://ohssr.xyz) 可用
