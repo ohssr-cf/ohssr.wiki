@@ -6,3 +6,4 @@
 ### [300cloud.me](http://300cloud.me) 可用
 
 ### [ohssr.xyz](http://ohssr.xyz) 可用
+### [ohssr.de](http://ohssr.de) 可用
