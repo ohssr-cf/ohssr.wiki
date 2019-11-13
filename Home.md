@@ -4,7 +4,7 @@
 
 ### [ohssr.shop](http://ohssr.shop) 墙了国内无法访问
 
-### [300cloud.xyz](http;//300cloud.xyz)可用
+### [ohssr.club](http://ohssr.club)可用
 ### [ohssr.org](http:ohssr.org) 可用
 
 ### [ohssr.xyz](http://ohssr.xyz) 可用
