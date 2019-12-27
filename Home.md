@@ -6,6 +6,6 @@
 
 
 
-### [ohssr.bid](http://ohssr.bid) 可用
-### [ohssr.buzz](http://ohssr.buzz) 可用
-### [ohssr.life](http://ohssr.life)可用
+### [ohssr.bid](https://ohssr.bid) 可用
+### [ohssr.buzz](https://ohssr.buzz) 可用
+### [ohssr.today](https://ohssr.today)可用
