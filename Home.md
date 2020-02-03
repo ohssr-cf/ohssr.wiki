@@ -5,7 +5,6 @@
 ### 无法访问 ohssr.shop ,ohssr.fun，ohssr.nl，ohssr.xyz ,ohssr.org,ohssr.club,ohssr.live,ohssr.cloud,ohssr.de,ohssr.info,ohssr.biz,ohssr.work,ohssr.art
 
 
-
-### [ohssr.bid](https://ohssr.bid) 可用
-### [ohssr.buzz](https://ohssr.buzz) 可用
+### [ohssr.cn](https://ohssr.cn) 可用
+### [ohssr.ren](https://ohssr.ren) 可用
 ### [ohssr.today](https://ohssr.today)可用
