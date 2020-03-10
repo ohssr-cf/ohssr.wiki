@@ -5,6 +5,6 @@
 ### 无法访问 ohssr.shop ,ohssr.fun，ohssr.nl，ohssr.xyz ,ohssr.org,ohssr.club,ohssr.live,ohssr.cloud,ohssr.de,ohssr.info,ohssr.biz,ohssr.work,ohssr.art
 
 
-### [ohssr.cn](https://ohssr.cn) 可用
+### 注意：[ohssr.cn](https://ohssr.cn) 已经不可用 请大家保存ohssr99.xyz以便查询最新网址
 ### [ohssr.ren](https://ohssr.ren) 可用
 ### [ohssr.today](https://ohssr.today)可用
