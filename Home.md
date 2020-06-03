@@ -9,3 +9,4 @@
 ### [ohssr.wang](https://ohssr.wang) 可用
 ### [ohssr.today](https://ohssr.today)可用
 ### [ohssr.net.cn](https://ohssr.net.cn) 可用
+### [ohssr.bio](https://ohssr.bio) 可用
