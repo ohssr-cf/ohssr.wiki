@@ -11,3 +11,5 @@
 ### [ohssr.red](https://ohssr.red)可用
 ### [ohssr.net.cn](https://ohssr.net.cn) 可用
 ### [ohssr.bio](https://ohssr.bio) 可用
+### [ohssr.store](https://ohssr.store) 可用
+### [ohssr.love](https://ohssr.love) 可用
