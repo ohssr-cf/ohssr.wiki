@@ -8,6 +8,6 @@
 ### 注意：[ohssr.ren](https://ohssr.today) 已经不可用 请大家保存ohssr99.xyz以便查询最新网址
 ### [ohssr.wang](https://ohssr.wang) 可用
 ### [ohssr.buzz](https://ohssr.buzz) 可用
-### [ohssr.today](https://ohssr.today)可用
+### [ohssr.red](https://ohssr.red)可用
 ### [ohssr.net.cn](https://ohssr.net.cn) 可用
 ### [ohssr.bio](https://ohssr.bio) 可用
